@@ -147,6 +147,7 @@
 ## الأساسيات
 
 - [basics_structure](00-basics/basics_structure/basics_structure.ino): هيكل البرنامج
+- [basics_logic](00-basics/basics_logic/basics_logic.ino): الشروط والتكرار، ببرنامج كامل يشتغل
 - [basics_i2c_scanner](00-basics/basics_i2c_scanner/basics_i2c_scanner.ino): يدور على عنوان أي حساس I2C
 - [basics_millis](00-basics/basics_millis/basics_millis.ino): شغلتين سوه بدون delay
 - [migrate](00-basics/migrate/migrate.ino): نفس كود القفل، بس بـ millis
