@@ -26,33 +26,33 @@
 
 | المشروع | اللوحة | صفحة |
 |---|---|---|
-| [مقياس النبض والأوكسجين](projects/oximeter) | Arduino UNO R3 | 250 |
-| [جهاز تخطيط القلب](projects/ecg) | Arduino UNO R4 WiFi | 255 |
-| [محفز عضلات مع مراقبة](projects/ems) | Arduino Mega 2560 | 267 |
-| [جهاز كفاءة الرئة](projects/spiro) | Arduino Nano | 277 |
-| [جهاز شفط سوائل](projects/suction) | Arduino UNO R3 | 283 |
-| [جهاز طرد مركزي](projects/centrifuge) | Arduino UNO R3 | 289 |
-| [حاضنة تعليمية](projects/incubator) | Arduino UNO R3 | 297 |
+| [مقياس النبض والأوكسجين](projects/oximeter) | Arduino UNO R3 | 254 |
+| [جهاز تخطيط القلب](projects/ecg) | Arduino UNO R4 WiFi | 259 |
+| [محفز عضلات مع مراقبة](projects/ems) | Arduino Mega 2560 | 271 |
+| [جهاز كفاءة الرئة](projects/spiro) | Arduino Nano | 281 |
+| [جهاز شفط سوائل](projects/suction) | Arduino UNO R3 | 287 |
+| [جهاز طرد مركزي](projects/centrifuge) | Arduino UNO R3 | 293 |
+| [حاضنة تعليمية](projects/incubator) | Arduino UNO R3 | 301 |
 
 ### محركات وسيطرة
 
 | المشروع | اللوحة | صفحة |
 |---|---|---|
-| [ري تلقائي](projects/irrigation) | Arduino UNO R3 | 304 |
-| [قفل باب برقم سري](projects/doorlock) | Arduino UNO R3 | 309 |
-| [رادار مصغر](projects/radar) | Arduino UNO R3 | 314 |
-| [محرك يثبت سرعته](projects/pidpot) | Arduino UNO R3 | 319 |
-| [روبوت يتوازن ذاتيًا](projects/balance) | Arduino UNO R3 | 324 |
+| [ري تلقائي](projects/irrigation) | Arduino UNO R3 | 308 |
+| [قفل باب برقم سري](projects/doorlock) | Arduino UNO R3 | 313 |
+| [رادار مصغر](projects/radar) | Arduino UNO R3 | 318 |
+| [محرك يثبت سرعته](projects/pidpot) | Arduino UNO R3 | 323 |
+| [روبوت يتوازن ذاتيًا](projects/balance) | Arduino UNO R3 | 328 |
 
 ### قياس وأنظمة
 
 | المشروع | اللوحة | صفحة |
 |---|---|---|
-| [إشارة مرور بعداد](projects/traffic) | Arduino UNO R3 | 330 |
-| [مساعد ركن السيارة](projects/parking) | Arduino UNO R3 | 334 |
-| [ميزان مع معايرة](projects/scale) | Arduino UNO R3 | 338 |
-| [مسجل بيانات بالوقت](projects/logger) | Arduino UNO R3 | 343 |
-| [لوحة مراقبة بالهاتف](projects/dashboard) | ESP32 | 348 |
+| [إشارة مرور بعداد](projects/traffic) | Arduino UNO R3 | 334 |
+| [مساعد ركن السيارة](projects/parking) | Arduino UNO R3 | 338 |
+| [ميزان مع معايرة](projects/scale) | Arduino UNO R3 | 342 |
+| [مسجل بيانات بالوقت](projects/logger) | Arduino UNO R3 | 347 |
+| [لوحة مراقبة بالهاتف](projects/dashboard) | ESP32 | 352 |
 
 ## قبل أن تبدأ
 
