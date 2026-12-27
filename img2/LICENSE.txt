@@ -1,0 +1,5 @@
+Breadboard wiring drawings (w-*.webp) for the examples: CC BY-SA 4.0.
+Made with parts from Fritzing (CC BY-SA 3.0), the Adafruit Fritzing Library (CC BY-SA 3.0), SparkFun Fritzing Parts,
+mgesteiro/fritzing-parts (CC BY-SA 4.0), Atsumitsu/fritzing-parts (CC BY-SA 4.0), and MIT-licensed parts by
+Marcin Wisniowski, Thiago Vilella and squix78. Some parts were modified; missing modules were drawn by the author.
+The MIT license of this repository covers the code only.
